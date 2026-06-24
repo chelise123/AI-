@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>中老年肌少症膳食指导工具</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+html,body{height:100%;font-family:system-ui,SimHei,sans-serif;background:#f7f3ee;}
+</style>
+</head>
+<body>
+<script src="https://lf-cdn.coze.cn/obj/unpkg/flow-platform/chat-app-sdk/latest/libs/cn/index.js"></script>
+<script>
+new CozeWebSDK.WebChatClient({
+  config:{
+    bot_id:"7654923116556369954",
+    isIframe:true,
+  },
+  auth:{
+    type:"token",
+    token:"pat_kuqwmJJF61Dz7bavIqCXZ8NykOgiOA0aaAi6L10W6VyU9oebguPCvRreOJxF5RI3"
+  },
+  componentProps:{
+    title:"中老年肌少症膳食指导助手",
+    position:"full",
+    uploadable:false,
+    speechToText:false
+  }
+})
+</script>
+</body>
+</html>
